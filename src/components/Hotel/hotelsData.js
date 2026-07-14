@@ -1,0 +1,10 @@
+export const HOTELS = [
+  { id: "the-merrion", name: "The Merrion", location: "Dublin, Ireland", price: "$620", rating: 4.9, category: "City", img: "https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=900&auto=format&fit=crop" },
+  { id: "ashford-castle", name: "Ashford Castle", location: "Mayo, Ireland", price: "$890", rating: 5.0, category: "Mountain", img: "https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?q=80&w=900&auto=format&fit=crop" },
+  { id: "singita-sabora", name: "Singita Sabora", location: "Serengeti, Tanzania", price: "$1,240", rating: 4.8, category: "Safari", img: "https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=900&auto=format&fit=crop" },
+  { id: "explora-patagonia", name: "Explora Patagonia", location: "Torres del Paine, Chile", price: "$980", rating: 4.9, category: "Mountain", img: "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=900&auto=format&fit=crop" },
+  { id: "nihi-sumba", name: "Nihi Sumba", location: "Sumba, Indonesia", price: "$1,100", rating: 4.8, category: "Beach", img: "https://images.unsplash.com/photo-1573052905904-34ad8c27f0cc?q=80&w=900&auto=format&fit=crop" },
+  { id: "amankora", name: "Amankora", location: "Paro, Bhutan", price: "$1,450", rating: 4.9, category: "Mountain", img: "https://images.unsplash.com/photo-1600264472522-0d3f3b73a7a3?q=80&w=900&auto=format&fit=crop" },
+  { id: "rambagh-palace", name: "Rambagh Palace", location: "Jaipur, India", price: "$540", rating: 4.7, category: "City", img: "https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=900&auto=format&fit=crop" },
+  { id: "private-island-fiji", name: "Vomo Island", location: "Fiji", price: "$1,650", rating: 5.0, category: "Private Island", img: "https://images.unsplash.com/photo-1573790387438-4da905039392?q=80&w=900&auto=format&fit=crop" },
+];
