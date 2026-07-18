@@ -1,10 +1,10 @@
 import Hero from "../components/Home/Hero";
 import Destinations from "../components/Home/Destinations";
-import SearchBox from "../components/home/SearchBox";
-import PopularHotels from "../components/home/PopularHotels";
-import WhyChooseUs from "../components/home/WhyChooseUs";
-import Testimonials from "../components/home/Testimonials";
-import Newsletter from "../components/home/Newsletter";
+import SearchBox from "../components/Home/SearchBox";
+import PopularHotels from "../components/Home/PopularHotels";
+import WhyChooseUs from "../components/Home/WhyChooseUs";
+import Testimonials from "../components/Home/Testimonials";
+import Newsletter from "../components/Home/Newsletter";
 
 const Home = () => {
   return (
