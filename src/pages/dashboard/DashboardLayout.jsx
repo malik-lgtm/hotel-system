@@ -1,7 +1,7 @@
 import React from "react";
 import { Outlet } from "react-router-dom";
-import Sidebar from "../../components/dashboard/Sidebar";
-import Topbar from "../../components/dashboard/Topbar";
+import Sidebar from "../../components/Dashboard/Sidebar";
+import Topbar from "../../components/Dashboard/Topbar";
 
 export default function DashboardLayout() {
   return (
